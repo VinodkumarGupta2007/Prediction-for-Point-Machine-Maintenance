@@ -36,4 +36,4 @@ streamlit run app.py
 
 ## Note
 
-The data is synthetic, generated for M. Tech in Railway Engineering (Working Professionals) course project at Gati Shakti Vishwavidyalaya. It is not real Indian Railways data. The app supports the maintainer's decision; it does not replace it.
+The data is synthetic, generated for M. Tech in Railway Engineering (Working Professionals) course project at Gati Shakti Vishwavidyalaya by Me and A fellow student. It is not real Indian Railways data. The app supports the maintainer's decision; it does not replace it.
