@@ -1,6 +1,0 @@
-streamlit
-pandas
-numpy
-scikit-learn==<the version Colab printed>
-joblib
-openpyxl
